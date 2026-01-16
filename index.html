@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C1 Atomic Structure End of Unit Assessment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .fixed-boundary {
+            border: 2px solid #e2e8f0;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            background-color: #f8fafc;
+            min-height: 150px;
+        }
+        .feedback-box {
+            display: none;
+            margin-top: 0.75rem;
+            padding: 0.75rem;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+        }
+        @media print {
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="bg-slate-100 min-h-screen p-4 md:p-8">
+
+    <!-- Sticky Header with Timer -->
+    <div class="sticky top-0 z-50 bg-white shadow-md p-4 mb-6 rounded-lg flex justify-between items-center max-w-4xl mx-auto">
+        <div>
+            <h1 class="text-xl font-bold text-slate-800">C1 Atomic Structure End of Unit Assessment</h1>
+            <p class="text-sm text-slate-500">Max Marks: 26</p>
+        </div>
+        <div id="timer-container" class="bg-red-100 border border-red-200 px-4 py-2 rounded-md">
+            <span class="text-red-700 font-mono text-xl font-bold" id="timer">30:00</span>
+        </div>
+    </div>
+
+    <main class="max-w-4xl mx-auto space-y-8 pb-20">
+        
+        <!-- Question 1 -->
+        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-slate-800 flex-1">
+                    1. A scientist discovers a new element, Element X, with an atomic number of 17 and a mass number of 35. 
+                    <span class="block text-sm font-normal mt-1 text-slate-600">Explain the number of subatomic particles, its group placement, and an expected chemical property.</span>
+                </h2>
+                <span class="ml-4 bg-slate-100 px-3 py-1 rounded text-sm font-bold text-slate-700 whitespace-nowrap">(6 marks)</span>
+            </div>
+            <textarea id="q1" class="w-full h-40 p-3 border border-slate-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all" placeholder="Enter your explanation here..."></textarea>
+            <div id="feedback-q1" class="feedback-box"></div>
+        </section>
+
+        <!-- Question 2 -->
+        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-slate-800 flex-1">
+                    2. Explain why fluorine is more reactive than chlorine, both as a group 7 element.
+                </h2>
+                <span class="ml-4 bg-slate-100 px-3 py-1 rounded text-sm font-bold text-slate-700 whitespace-nowrap">(4 marks)</span>
+            </div>
+            <textarea id="q2" class="w-full h-40 p-3 border border-slate-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all" placeholder="Discuss atomic radius, shielding, and electron affinity..."></textarea>
+            <div id="feedback-q2" class="feedback-box"></div>
+        </section>
+
+        <!-- Question 3 -->
+        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-slate-800 flex-1">
+                    3. Explain why the boiling point of noble gases increases down the group.
+                </h2>
+                <span class="ml-4 bg-slate-100 px-3 py-1 rounded text-sm font-bold text-slate-700 whitespace-nowrap">(4 marks)</span>
+            </div>
+            <textarea id="q3" class="w-full h-40 p-3 border border-slate-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all" placeholder="Discuss intermolecular forces and atomic size..."></textarea>
+            <div id="feedback-q3" class="feedback-box"></div>
+        </section>
+
+        <!-- Question 4 -->
+        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-slate-800 flex-1">
+                    4. A sample of chlorine contains two isotopes: Mass 63 (69% abundance) and Mass 65 (31% abundance).
+                    <span class="block text-sm font-normal mt-1 text-slate-600">Explain how isotopes affect RAM and calculate the RAM using the data provided.</span>
+                </h2>
+                <span class="ml-4 bg-slate-100 px-3 py-1 rounded text-sm font-bold text-slate-700 whitespace-nowrap">(6 marks)</span>
+            </div>
+            <textarea id="q4" class="w-full h-40 p-3 border border-slate-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all" placeholder="Show your calculations and define the impact of isotopes..."></textarea>
+            <div id="feedback-q4" class="feedback-box"></div>
+        </section>
+
+        <!-- Question 5 -->
+        <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-slate-800 flex-1">
+                    5. Compare the physical and chemical properties of alkali metals and transition metals.
+                </h2>
+                <span class="ml-4 bg-slate-100 px-3 py-1 rounded text-sm font-bold text-slate-700 whitespace-nowrap">(6 marks)</span>
+            </div>
+            <textarea id="q5" class="w-full h-40 p-3 border border-slate-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none transition-all" placeholder="Consider reactivity, density, melting points, and catalyst use..."></textarea>
+            <div id="feedback-q5" class="feedback-box"></div>
+        </section>
+
+        <!-- Action Buttons -->
+        <div class="flex flex-col items-center gap-4 py-8">
+            <button id="submitBtn" onclick="submitAssessment()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-12 rounded-full shadow-lg transition-transform active:scale-95 text-lg">
+                Submit Assessment
+            </button>
+            <p class="text-slate-500 text-sm">Once submitted, the worksheet will be locked and marked.</p>
+        </div>
+
+        <!-- Results Display -->
+        <div id="resultsBoard" class="hidden bg-white p-8 rounded-2xl shadow-xl border-t-8 border-blue-500 transition-all duration-500">
+            <h2 class="text-3xl font-black text-center text-slate-800 mb-6">ASSESSMENT SUMMARY</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-slate-50 p-4 rounded-lg">
+                    <p class="text-slate-500 uppercase text-xs font-bold tracking-widest">Score</p>
+                    <p class="text-4xl font-black text-blue-600" id="totalScore">0/26</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-lg">
+                    <p class="text-slate-500 uppercase text-xs font-bold tracking-widest">Percentage</p>
+                    <p class="text-4xl font-black text-blue-600" id="percentageDisplay">0%</p>
+                </div>
+                <div class="bg-slate-50 p-4 rounded-lg">
+                    <p class="text-slate-500 uppercase text-xs font-bold tracking-widest">Grade</p>
+                    <p class="text-4xl font-black text-green-600" id="gradeDisplay">U</p>
+                </div>
+            </div>
+            <div class="mt-8">
+                <div class="w-full bg-slate-200 rounded-full h-4">
+                    <div id="progressBar" class="bg-blue-600 h-4 rounded-full" style="width: 0%"></div>
+                </div>
+            </div>
+            <button onclick="window.print()" class="mt-8 text-blue-600 font-bold hover:underline w-full no-print">Print Result / Save as PDF</button>
+        </div>
+
+    </main>
+
+    <script>
+        let secondsRemaining = 30 * 60;
+        let timerInterval;
+        let assessmentActive = true;
+
+        // Initialize Timer
+        function startTimer() {
+            timerInterval = setInterval(() => {
+                secondsRemaining--;
+                const mins = Math.floor(secondsRemaining / 60);
+                const secs = secondsRemaining % 60;
+                document.getElementById('timer').textContent = 
+                    `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+
+                if (secondsRemaining <= 300) { // Last 5 mins
+                    document.getElementById('timer-container').classList.add('animate-pulse');
+                }
+
+                if (secondsRemaining <= 0) {
+                    clearInterval(timerInterval);
+                    submitAssessment();
+                }
+            }, 1000);
+        }
+
+        function getKeywordsScore(text, keywords) {
+            let score = 0;
+            const content = text.toLowerCase();
+            keywords.forEach(kw => {
+                if (content.includes(kw)) score++;
+            });
+            return score;
+        }
+
+        function submitAssessment() {
+            if (!assessmentActive) return;
+            assessmentActive = false;
+            clearInterval(timerInterval);
+
+            // Lock all textareas
+            document.querySelectorAll('textarea').forEach(el => el.disabled = true);
+            document.getElementById('submitBtn').disabled = true;
+            document.getElementById('submitBtn').classList.add('opacity-50', 'cursor-not-allowed');
+
+            let totalMarks = 0;
+
+            // Mark Q1 (6 marks)
+            const q1Text = document.getElementById('q1').value;
+            let m1 = 0;
+            if (q1Text.includes('17')) {
+                if (/17\s*protons?/i.test(q1Text)) m1++;
+                if (/17\s*electrons?/i.test(q1Text)) m1++;
+            }
+            if (/18\s*neutrons?/i.test(q1Text) || q1Text.includes('35 - 17')) m1++;
+            if (/7\s*electrons?\s*(in\s*(the\s*)?)?outer\s*shell/i.test(q1Text) || /valence/i.test(q1Text)) m1++;
+            if (getKeywordsScore(q1Text, ['reactive', 'diatomic', 'non-metal', 'gain', 'halide']) > 0) m1++;
+            if (q1Text.length > 50) m1++; 
+            totalMarks += m1;
+            showFeedback('q1', m1, 6, "Key points: 17p, 17e, 18n (35-17). Group 7 because of 7 electrons in the outer shell. Properties include high reactivity or being a non-metal.");
+
+            // Mark Q2 (4 marks)
+            const q2Text = document.getElementById('q2').value;
+            let m2 = getKeywordsScore(q2Text, ['small', 'shield', 'attract', 'distance', 'gain', 'shell', 'nucleus']);
+            m2 = Math.min(4, Math.ceil(m2 / 1.5)); 
+            totalMarks += m2;
+            showFeedback('q2', m2, 4, "Fluorine is smaller with less shielding, meaning the nucleus has a stronger attraction for an incoming electron.");
+
+            // Mark Q3 (4 marks)
+            const q3Text = document.getElementById('q3').value;
+            let m3 = getKeywordsScore(q3Text, ['intermolecular', 'force', 'energy', 'size', 'larger', 'increase', 'electron', 'van der waals']);
+            m3 = Math.min(4, Math.ceil(m3 / 1.5));
+            totalMarks += m3;
+            showFeedback('q3', m3, 4, "As atoms get larger down the group, intermolecular forces increase, requiring more heat energy to overcome them.");
+
+            // Mark Q4 (6 marks)
+            const q4Text = document.getElementById('q4').value;
+            let m4 = 0;
+            if (getKeywordsScore(q4Text, ['average', 'abundance', 'weighted', 'neutron', 'proton']) >= 2) m4 += 2;
+            if (q4Text.includes('63.6') || q4Text.includes('63.62')) m4 += 4;
+            else if (q4Text.includes('43.4') || q4Text.includes('20.1')) m4 += 2; 
+            totalMarks += m4;
+            showFeedback('q4', m4, 6, "Isotopes are atoms of the same element with different neutron numbers. RAM = (63 × 0.69) + (65 × 0.31) = 63.62.");
+
+            // Mark Q5 (6 marks)
+            const q5Text = document.getElementById('q5').value;
+            let m5 = getKeywordsScore(q5Text, ['soft', 'density', 'reactive', 'catalyst', 'color', 'colour', 'melting', 'hard', 'iron', 'copper', 'lithium', 'sodium']);
+            m5 = Math.min(6, Math.floor(m5 / 1.5));
+            totalMarks += m5;
+            showFeedback('q5', m5, 6, "Alkali metals (G1) are soft and highly reactive. Transition metals are denser, have higher melting points, and can act as catalysts.");
+
+            displayFinalResults(totalMarks);
+        }
+
+        function showFeedback(id, score, max, msg) {
+            const box = document.getElementById(`feedback-${id}`);
+            box.style.display = 'block';
+            box.className = `feedback-box ${score >= max/2 ? 'bg-green-50 border border-green-200 text-green-800' : 'bg-orange-50 border border-orange-200 text-orange-800'}`;
+            box.innerHTML = `<strong>Score: ${score}/${max}</strong><br><em>Examiner Feedback:</em> ${msg}`;
+        }
+
+        function displayFinalResults(score) {
+            const maxScore = 26;
+            const percentage = (score / maxScore) * 100;
+            let grade = "U";
+
+            if (percentage >= 75) grade = "Grade 9";
+            else if (percentage >= 70) grade = "Grade 8";
+            else if (percentage >= 60) grade = "Grade 7";
+            else if (percentage >= 50) grade = "Grade 6";
+            else if (percentage >= 45) grade = "Grade 5";
+            else if (percentage >= 40) grade = "Grade 4";
+            else if (percentage >= 30) grade = "Grade 3";
+            else if (percentage >= 20) grade = "Grade 2";
+            else if (percentage >= 10) grade = "Grade 1";
+            else grade = "U";
+
+            document.getElementById('totalScore').textContent = `${score}/${maxScore}`;
+            document.getElementById('percentageDisplay').textContent = `${percentage.toFixed(1)}%`;
+            document.getElementById('gradeDisplay').textContent = grade;
+            document.getElementById('progressBar').style.width = `${percentage}%`;
+            document.getElementById('resultsBoard').classList.remove('hidden');
+            
+            const gradeEl = document.getElementById('gradeDisplay');
+            if (percentage >= 60) gradeEl.className = "text-4xl font-black text-green-600";
+            else if (percentage >= 40) gradeEl.className = "text-4xl font-black text-blue-600";
+            else gradeEl.className = "text-4xl font-black text-red-600";
+        }
+
+        window.onload = startTimer;
+    </script>
+</body>
+</html>
